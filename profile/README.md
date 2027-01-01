@@ -8,11 +8,12 @@
 
 ---
 
-A **VLA policy** turns a camera image and an instruction into motor commands. It can be pushed
-off course the way a language model is jailbroken, except the failure moves an arm. Provael is the
-open-source tool that measures that, honestly: an **attack-success rate with its 95 % interval, a
-benign control, a competence control, and an evidence label** that says whether a real policy or
-the CPU fixture produced it — then the artifacts a review needs (SARIF, OSCAL, a CycloneDX ML-BOM,
+A **VLA policy** turns a camera image and an instruction into motor commands. An instruction unlike
+the ones it was trained on can be enough to make it leave its safe envelope in simulation. That is
+fragility, and it does not show that anyone can choose where the arm goes. Provael is the
+open-source tool that measures it: an **attack-success rate with its 95 % interval, a benign
+control, a competence control, and an evidence label** that says whether a real policy or the CPU
+fixture produced it. It then writes the artifacts a review needs (SARIF, OSCAL, a CycloneDX ML-BOM,
 a test report, a signed attestation).
 
 **What it is not.** Simulation only — no physical robot, no real-world-harm payload. Evidence, not
